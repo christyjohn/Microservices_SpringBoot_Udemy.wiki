@@ -31,3 +31,53 @@
 * Old functionality → slowly “strangled”
     
 **Used heavily in legacy modernization**
+
+## 2️⃣ Data Management Patterns
+
+**How services handle data**
+
+🔹 **Database per Service**
+
+* Each microservice owns its own database
+* No shared schemas
+
+**Benefits**
+
+* Loose coupling
+* Independent scaling
+
+**Trade-off**
+
+* Complex queries across services
+
+🔹 **Saga Pattern**
+
+Handles **distributed transactions** without 2PC
+
+🔸 **Choreography**
+
+* Services emit events
+* Others react
+
+🔸 **Orchestration**
+
+* Central saga coordinator controls flow
+
+**Example**
+
+* Order → Payment → Inventory → Shipping
+
+🔹 **Event Sourcing**
+
+* Store events, not current state
+* State = replay of events
+
+**Powerful but heavy**
+
+* Great for audit & financial systems
+* Complex to reason about
+
+🔹 **CQRS (Command Query Responsibility Segregation)**
+
+* Separate write and read models
+* Often paired with Event Sourcing
