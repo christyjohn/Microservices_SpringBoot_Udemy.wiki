@@ -235,7 +235,7 @@ Examples:
 * Never store secrets in code
 * Use Vault / KMS
 
-## 0️⃣ **Anti-Patterns **
+## 0️⃣ Anti-Patterns 
 
 > ❌ Shared database
 > ❌ Chatty synchronous calls
