@@ -151,7 +151,7 @@ Handles **distributed transactions** without 2PC
 
 * Return cached / default response when things break
 
-##6️⃣ Discovery & Configuration Patterns
+## 6️⃣ Discovery & Configuration Patterns
 
 **How services find each other**
 
@@ -237,9 +237,10 @@ Examples:
 
 ## 0️⃣ **Anti-Patterns **
 
-❌ Shared database
-❌ Chatty synchronous calls
-❌ God API Gateway
-❌ Distributed monolith
-❌ No observability
-❌ Too many microservices too early
+> ❌ Shared database
+> ❌ Chatty synchronous calls
+> ❌ God API Gateway
+> ❌ Distributed monolith
+> ❌ No observability
+> ❌ Too many microservices too early
+
