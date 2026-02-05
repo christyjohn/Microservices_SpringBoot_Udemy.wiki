@@ -54,12 +54,12 @@
 
 Handles **distributed transactions** without 2PC
 
-🔸 **Choreography**
+1. 🔸 **Choreography**
 
 * Services emit events
 * Others react
 
-🔸 **Orchestration**
+2. 🔸 **Orchestration**
 
 * Central saga coordinator controls flow
 
