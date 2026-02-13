@@ -84,3 +84,7 @@ eg: `docker run -d -p 8080:8080 chrystejon/accounts:latest`
 ### Docker Compose ###
 
 `docker compose up -d` and `docker compose down`
+
+`docker compose stop` - only stop container, not removed.
+
+`docker compose start` - start stopped container.
