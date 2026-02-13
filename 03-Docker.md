@@ -76,3 +76,11 @@ eg: `docker run -d -p 8080:8080 chrystejon/accounts:latest`
 ```
 
 `mvn compile jib:dockerBuild`
+
+### Push images to Docker Hub ###
+
+`docker image push docker.io/chrystejon/<image_name>:<tag>`
+
+### Docker Compose ###
+
+`docker compose up -d` and `docker compose down`
