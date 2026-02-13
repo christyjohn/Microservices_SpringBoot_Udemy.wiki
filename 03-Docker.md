@@ -59,3 +59,20 @@ eg: `docker run -d -p 8080:8080 chrystejon/accounts:latest`
 ```
 
 `mvn spring-boot:build-image`
+
+### Using Google Jib ###
+
+```
+<plugin>
+	<groupId>com.google.cloud.tools</groupId>
+	<artifactId>jib-maven-plugin</artifactId>
+	<version>3.5.1</version>
+	<configuration>
+		<to>
+		    <image>chrystejon/${project.artifactId}-ez:latest</image>
+		</to>
+	</configuration>
+</plugin>
+```
+
+`mvn compile jib:dockerBuild`
