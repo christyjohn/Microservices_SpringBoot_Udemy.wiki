@@ -90,4 +90,4 @@ eg: `docker run -d -p 8080:8080 chrystejon/accounts:latest`
 `docker compose start` - start stopped container.
 
 ### Run MYSQL ###
-`docker run -p 3306:3306 --name accountsdb -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=accountsdb -d`
+`docker run -p 3306:3306 --name accountsdb -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=accountsdb -d mysql`
