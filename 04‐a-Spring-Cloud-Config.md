@@ -33,3 +33,11 @@ Typically:
 * Vault
 * AWS S3
 * Database
+
+### ConfigServer microservice ###
+
+**@EnableConfigServer**
+
+Add at the main class.
+
+## Spring Cloud Bus ##
